@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>St4rtup · Caso de estudio de un producto en pausa</title>
+  <meta name="description" content="Caso de estudio de St4rtup, un CRM de ventas y marketing para startups: leads, pipeline, seguimiento comercial, email, marketing y 23 automatizaciones predefinidas. Producto en pausa desde noviembre de 2026.">
+  <meta property="og:title" content="St4rtup · Caso de estudio">
+  <meta property="og:description" content="Un CRM de ventas y marketing para startups, contado desde su código. Producto en pausa desde noviembre de 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="banner.webp">
+  <meta name="theme-color" content="#1e6fd9">
+  <link rel="icon" href="assets/st4rtup-icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="#contenido" aria-label="St4rtup, ir al inicio del contenido">
+        <img src="assets/st4rtup-icono.svg" alt="" width="34" height="34">
+        <span aria-hidden="true"><span class="s4">st4r</span><span class="tup">tup</span></span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <ul>
+          <li><a href="#que-hacia">Qué hacía</a></li>
+          <li><a href="#automatizaciones">Automatizaciones</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#capturas">Capturas</a></li>
+          <li><a href="#decisiones">Decisiones</a></li>
+          <li><a href="#estado">Estado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="portada">
+      <div class="contenedor">
+        <p class="antetitulo">Caso de estudio · Producto en pausa</p>
+        <h1><span class="s4">St4r</span><span class="tup">tup</span></h1>
+        <p class="entradilla">Un CRM de ventas y marketing para startups. Leads, pipeline de oportunidades, seguimiento comercial, email, marketing y automatizaciones en una sola aplicación web, pensada para equipos pequeños que venden sin un departamento comercial detrás.</p>
+        <p class="pastilla"><span class="punto" aria-hidden="true"></span>En pausa desde noviembre de 2026</p>
+
+        <div class="cifras" role="list">
+          <div class="cifra" role="listitem"><b>23</b><span>automatizaciones predefinidas en el código</span></div>
+          <div class="cifra" role="listitem"><b>6</b><span>etapas en el pipeline de oportunidades</span></div>
+          <div class="cifra" role="listitem"><b>3</b><span>roles de usuario: administrador, comercial y lectura</span></div>
+          <div class="cifra" role="listitem"><b>3</b><span>idiomas en la navegación: español, inglés y portugués</span></div>
+        </div>
+
+        <figure class="escaparate">
+          <div class="marco"><img src="assets/capturas/portada.webp" width="1440" height="520" alt="Cabecera de la web de St4rtup: «Tu CRM de ventas. Simple. Potente. Para startups.», con el subtítulo «Pipeline, marketing, emails, llamadas IA, SEO y automatizaciones. Todo en un solo lugar» y los botones Empezar gratis y Ver funcionalidades."></div>
+          <figcaption><strong>La web del producto.</strong> Así se presentaba St4rtup en su página de inicio.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <section id="que-hacia" aria-labelledby="t-que-hacia">
+      <div class="contenedor">
+        <p class="antetitulo">El producto</p>
+        <h2 id="t-que-hacia">Qué hacía</h2>
+        <p class="intro">Nació como el CRM interno de un fundador técnico que vendía solo, y en marzo de 2026 se convirtió en un producto genérico para startups, con los datos de cada cliente separados en su propia organización. Cubría el ciclo comercial completo, desde que entra un contacto hasta la encuesta de satisfacción después del cierre.</p>
+
+        <div class="rejilla r3">
+          <div class="tarjeta">
+            <div class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/><path d="M16 3.5a4 4 0 0 1 0 7.5M22 21c0-3-1.8-5.5-4.5-6.5"/></svg></div>
+            <h3>Leads y contactos</h3>
+            <p>Base de prospección con estado (de nuevo a ganado, perdido o dormido), origen, puntuación e importación desde CSV. Cada empresa tenía sus contactos con rol, nivel de influencia y relación.</p>
+          </div>
+          <div class="tarjeta">
+            <div class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="11" rx="1.5"/><rect x="17" y="4" width="4" height="7" rx="1.5"/></svg></div>
+            <h3>Pipeline de oportunidades</h3>
+            <p>Seis etapas, de descubrimiento a ganada o perdida, en vista de tabla o tablero Kanban de arrastrar y soltar. Incluía reglas de pipeline y ofertas con su propio ciclo (borrador, enviada, aceptada, rechazada).</p>
+          </div>
+          <div class="tarjeta">
+            <div class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></div>
+            <h3>Seguimiento comercial</h3>
+            <p>Visitas presenciales, virtuales o telefónicas con su resultado; acciones con prioridad y fecha límite; una vista «Mi día» con lo pendiente y lo vencido, y un calendario unificado.</p>
+          </div>
+          <div class="tarjeta">
+            <div class="icono nar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <h3>Email desde el CRM</h3>
+            <p>Envío desde la propia ficha con seis proveedores intercambiables y seguimiento de aperturas, clics y respuestas. Las interacciones sumaban puntos al lead.</p>
+          </div>
+          <div class="tarjeta">
+            <div class="icono nar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1Z"/><path d="M16 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></div>
+            <h3>Marketing</h3>
+            <p>Un área propia con campañas, embudos, calendario editorial, generador de enlaces UTM, analítica y un centro de SEO con generación de contenido asistida por IA.</p>
+          </div>
+          <div class="tarjeta">
+            <div class="icono nar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="m8 15 3-4 3 2 5-6"/></svg></div>
+            <h3>Postventa e informes</h3>
+            <p>Encuestas NPS y CSAT con enlace público, revisiones mensuales por cuenta, planes de cuenta e informes exportables a CSV y PDF.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion-alt" aria-labelledby="t-flujo">
+      <div class="contenedor">
+        <p class="antetitulo">Un ejemplo</p>
+        <h2 id="t-flujo">El recorrido de un lead</h2>
+        <p class="intro">Cómo encajaban las piezas, según las automatizaciones definidas en el código. Cada paso lleva el identificador de la automatización que lo movía.</p>
+        <ol class="flujo">
+          <li><h3>Entra</h3><p>Llega por el formulario web o por una importación por lotes, con su origen anotado. <code>LD-01</code> <code>IN-01</code></p></li>
+          <li><h3>Se puntúa</h3><p>Unas reglas suman puntos por perfil y por cada apertura, clic o respuesta. <code>LD-04</code> <code>EM-02</code></p></li>
+          <li><h3>Primer contacto</h3><p>Secuencia de bienvenida de tres emails: día 0, día 3 y día 7. <code>EM-01</code></p></li>
+          <li><h3>Visita y acciones</h3><p>Tras una visita se crean las acciones de seguimiento; las vencidas escalan. <code>VI-01</code> <code>AC-02</code></p></li>
+          <li><h3>Oportunidad</h3><p>Cada cambio de etapa dispara tareas; si pasa 14 días sin actividad, salta una alerta. <code>PI-01</code> <code>PI-03</code></p></li>
+          <li><h3>Postventa</h3><p>30 días después de ganarla, encuesta NPS; una nota baja abre una acción urgente. <code>SV-01</code></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="automatizaciones" aria-labelledby="t-automatizaciones">
+      <div class="contenedor">
+        <p class="antetitulo">Automatización</p>
+        <h2 id="t-automatizaciones">23 automatizaciones en 8 áreas</h2>
+        <p class="intro">El catálogo de automatizaciones venía predefinido y se activaba desde la propia aplicación, cada una con su disparador (webhook, horario o evento del CRM). Las críticas pasaron a un motor interno de flujos; n8n quedó como alternativa opcional, siempre a través de la API.</p>
+
+        <div class="tabla-envoltorio" tabindex="0" role="region" aria-label="Tabla de automatizaciones, desplazable en horizontal">
+          <table class="tabla">
+            <caption>Catálogo predefinido. La documentación del proyecto habla de 22; el código define 23.</caption>
+            <thead>
+              <tr><th scope="col">Área</th><th scope="col">Automatizaciones</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Email</td><td><code>EM-01</code> Secuencia de bienvenida · <code>EM-02</code> Seguimiento de aperturas y clics · <code>EM-03</code> Reactivación de leads dormidos · <code>EM-04</code> Seguimiento tras la visita</td></tr>
+              <tr><td>Leads y captación</td><td><code>LD-01</code> Formulario web · <code>LD-02</code> Sincronización con Apollo.io · <code>LD-03</code> Enriquecimiento automático · <code>LD-04</code> Puntuación automática</td></tr>
+              <tr><td>Visitas</td><td><code>VI-01</code> Acciones tras la visita · <code>VI-02</code> Recordatorio previo · <code>VI-03</code> Sincronización con Google Calendar</td></tr>
+              <tr><td>Acciones y alertas</td><td><code>AC-01</code> Resumen diario · <code>AC-02</code> Escalado de vencidas · <code>AC-03</code> Cierre automático</td></tr>
+              <tr><td>Pipeline</td><td><code>PI-01</code> Disparadores por cambio de etapa · <code>PI-02</code> Informe semanal · <code>PI-03</code> Alerta de oportunidad estancada</td></tr>
+              <tr><td>Seguimiento mensual</td><td><code>MR-01</code> Revisión mensual automática · <code>MR-02</code> Informe mensual consolidado</td></tr>
+              <tr><td>Encuestas</td><td><code>SV-01</code> NPS tras el cierre · <code>SV-02</code> CSAT trimestral</td></tr>
+              <tr><td>Integraciones</td><td><code>IN-01</code> Importación de leads por lotes · <code>IN-02</code> Avisos centralizados por Telegram</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura" class="seccion-alt" aria-labelledby="t-arquitectura">
+      <div class="contenedor">
+        <p class="antetitulo">Cómo funcionaba</p>
+        <h2 id="t-arquitectura">Arquitectura</h2>
+        <p class="intro">Una aplicación de página única que habla con una API REST, un monolito modular en Python sobre PostgreSQL y servicios externos detrás de capas propias. Esquema simplificado, dibujado para esta página.</p>
+
+        <figure class="diagrama">
+          <svg class="diagrama-ancho" viewBox="0 0 1000 470" role="img" aria-labelledby="svg-t svg-d" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+            <title id="svg-t">Arquitectura de St4rtup</title>
+            <desc id="svg-d">El navegador carga la aplicación React y se autentica con Supabase Auth. La aplicación llama a la API FastAPI, que valida el token y escribe en PostgreSQL. Dentro del servidor, un planificador y un motor de flujos ejecutan las automatizaciones. La API se comunica con n8n de forma opcional mediante webhooks firmados, y con proveedores de email, mensajería y modelos de IA.</desc>
+            <defs>
+              <marker id="flecha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#55657a"/></marker>
+            </defs>
+            <!-- Cliente -->
+            <rect x="20" y="40" width="240" height="150" rx="14" fill="#ebf4ff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="40" y="72" font-size="13" font-weight="700" fill="#1857b0" letter-spacing="1.5">NAVEGADOR</text>
+            <text x="40" y="100" font-size="18" font-weight="800" fill="#0f172a">Aplicación web</text>
+            <text x="40" y="126" font-size="14" fill="#334155">React 18 · Vite · Tailwind</text>
+            <text x="40" y="148" font-size="14" fill="#334155">React Query · Zustand</text>
+            <text x="40" y="170" font-size="14" fill="#334155">Español, inglés, portugués</text>
+            <!-- Auth -->
+            <rect x="20" y="290" width="240" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="40" y="322" font-size="13" font-weight="700" fill="#55657a" letter-spacing="1.5">IDENTIDAD</text>
+            <text x="40" y="350" font-size="18" font-weight="800" fill="#0f172a">Supabase Auth</text>
+            <text x="40" y="375" font-size="14" fill="#334155">Sesión con token JWT</text>
+            <!-- API -->
+            <rect x="370" y="40" width="290" height="250" rx="14" fill="#ffffff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="390" y="72" font-size="13" font-weight="700" fill="#1857b0" letter-spacing="1.5">SERVIDOR</text>
+            <text x="390" y="100" font-size="18" font-weight="800" fill="#0f172a">API REST /api/v1</text>
+            <text x="390" y="124" font-size="14" fill="#334155">FastAPI asíncrono · monolito modular</text>
+            <rect x="390" y="140" width="250" height="34" rx="8" fill="#f1f5f9"/>
+            <text x="404" y="162" font-size="14" fill="#0f172a">Endpoints → servicios → modelos</text>
+            <rect x="390" y="182" width="250" height="34" rx="8" fill="#fff3e6"/>
+            <text x="404" y="204" font-size="14" fill="#0f172a">Planificador (APScheduler)</text>
+            <rect x="390" y="224" width="250" height="34" rx="8" fill="#fff3e6"/>
+            <text x="404" y="246" font-size="14" fill="#0f172a">Motor interno de flujos</text>
+            <text x="390" y="278" font-size="13" fill="#55657a">Datos separados por organización</text>
+            <!-- DB -->
+            <rect x="370" y="340" width="290" height="110" rx="14" fill="#ebf4ff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="390" y="372" font-size="13" font-weight="700" fill="#1857b0" letter-spacing="1.5">DATOS</text>
+            <text x="390" y="400" font-size="18" font-weight="800" fill="#0f172a">PostgreSQL</text>
+            <text x="390" y="425" font-size="14" fill="#334155">Enums nativos · UUID · JSONB · org_id</text>
+            <!-- Externos -->
+            <rect x="740" y="40" width="240" height="90" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="760" y="72" font-size="13" font-weight="700" fill="#55657a" letter-spacing="1.5">OPCIONAL</text>
+            <text x="760" y="100" font-size="18" font-weight="800" fill="#0f172a">n8n</text>
+            <text x="760" y="120" font-size="13" fill="#334155">Webhooks firmados con HMAC</text>
+            <rect x="740" y="150" width="240" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="760" y="180" font-size="16" font-weight="800" fill="#0f172a">Email</text>
+            <text x="760" y="202" font-size="13" fill="#334155">6 proveedores intercambiables</text>
+            <rect x="740" y="240" width="240" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="760" y="270" font-size="16" font-weight="800" fill="#0f172a">Mensajería</text>
+            <text x="760" y="292" font-size="13" fill="#334155">Telegram, Slack y Teams</text>
+            <rect x="740" y="330" width="240" height="70" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="760" y="360" font-size="16" font-weight="800" fill="#0f172a">Modelos de IA</text>
+            <text x="760" y="382" font-size="13" fill="#334155">Varios proveedores</text>
+            <!-- Flechas -->
+            <path d="M260 115 H362" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+            <text x="276" y="105" font-size="13" fill="#55657a">HTTPS + JWT</text>
+            <path d="M140 190 V282" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+            <text x="150" y="245" font-size="13" fill="#55657a">inicio de sesión</text>
+            <path d="M370 250 C 330 250, 320 345, 268 345" stroke="#55657a" stroke-width="2" fill="none" stroke-dasharray="5 5" marker-end="url(#flecha)"/>
+            <text x="268" y="292" font-size="13" fill="#55657a">valida el token</text>
+            <path d="M515 290 V332" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+            <path d="M660 85 H732" stroke="#55657a" stroke-width="2" fill="none" marker-start="url(#flecha)" marker-end="url(#flecha)"/>
+            <path d="M660 185 H732" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+            <path d="M660 230 C 700 230, 700 275, 732 275" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+            <path d="M660 260 C 710 260, 700 365, 732 365" stroke="#55657a" stroke-width="2" fill="none" marker-end="url(#flecha)"/>
+          </svg>
+
+          <svg class="diagrama-movil" viewBox="0 0 340 600" role="img" aria-labelledby="svgm-t svgm-d" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+            <title id="svgm-t">Arquitectura de St4rtup (versión compacta)</title>
+            <desc id="svgm-d">De arriba abajo: aplicación web en el navegador con sesión de Supabase Auth; API FastAPI con planificador y motor de flujos; base de datos PostgreSQL; y servicios externos: n8n opcional, email, mensajería y modelos de IA.</desc>
+            <defs>
+              <marker id="flecha-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#55657a"/></marker>
+            </defs>
+            <rect x="10" y="10" width="320" height="100" rx="14" fill="#ebf4ff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="26" y="38" font-size="12" font-weight="700" fill="#1857b0" letter-spacing="1.5">NAVEGADOR</text>
+            <text x="26" y="64" font-size="17" font-weight="800" fill="#0f172a">Aplicación web React</text>
+            <text x="26" y="88" font-size="13" fill="#334155">Sesión con Supabase Auth (JWT)</text>
+            <path d="M170 110 V146" stroke="#55657a" stroke-width="2" marker-end="url(#flecha-m)"/>
+            <rect x="10" y="150" width="320" height="140" rx="14" fill="#ffffff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="26" y="178" font-size="12" font-weight="700" fill="#1857b0" letter-spacing="1.5">SERVIDOR</text>
+            <text x="26" y="204" font-size="17" font-weight="800" fill="#0f172a">API REST FastAPI</text>
+            <text x="26" y="228" font-size="13" fill="#334155">Monolito modular asíncrono</text>
+            <text x="26" y="252" font-size="13" fill="#334155">Planificador y motor de flujos</text>
+            <text x="26" y="276" font-size="13" fill="#334155">Datos separados por organización</text>
+            <path d="M170 290 V326" stroke="#55657a" stroke-width="2" marker-end="url(#flecha-m)"/>
+            <rect x="10" y="330" width="320" height="80" rx="14" fill="#ebf4ff" stroke="#1e6fd9" stroke-width="2"/>
+            <text x="26" y="362" font-size="17" font-weight="800" fill="#0f172a">PostgreSQL</text>
+            <text x="26" y="388" font-size="13" fill="#334155">Enums nativos · UUID · JSONB</text>
+            <path d="M170 410 V446" stroke="#55657a" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#flecha-m)"/>
+            <rect x="10" y="450" width="320" height="140" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="26" y="478" font-size="12" font-weight="700" fill="#55657a" letter-spacing="1.5">SERVICIOS EXTERNOS</text>
+            <text x="26" y="504" font-size="14" fill="#0f172a">n8n (opcional, webhooks HMAC)</text>
+            <text x="26" y="528" font-size="14" fill="#0f172a">Email: 6 proveedores</text>
+            <text x="26" y="552" font-size="14" fill="#0f172a">Mensajería: Telegram, Slack, Teams</text>
+            <text x="26" y="576" font-size="14" fill="#0f172a">Modelos de IA: varios proveedores</text>
+          </svg>
+          <figcaption>Esquema simplificado. No representa el alojamiento concreto, que cambió a lo largo de la vida del proyecto.</figcaption>
+        </figure>
+
+        <div class="rejilla r2">
+          <div class="tarjeta">
+            <h3>Pila técnica</h3>
+            <ul class="lista">
+              <li>Frontend en React 18 con Vite y Tailwind CSS; React Query para el estado del servidor y Zustand para el local.</li>
+              <li>Backend en FastAPI asíncrono con SQLAlchemy 2 y Pydantic v2.</li>
+              <li>PostgreSQL con enums nativos para los estados, UUID como clave y JSONB para datos variables.</li>
+              <li>Autenticación con Supabase Auth y tokens JWT validados en cada petición.</li>
+            </ul>
+          </div>
+          <div class="tarjeta">
+            <h3>Piezas de soporte</h3>
+            <ul class="lista">
+              <li>Planificador APScheduler para las automatizaciones con horario.</li>
+              <li>Motor interno de flujos que reacciona a eventos del CRM: lead creado, cambio de etapa, email abierto, visita registrada.</li>
+              <li>Webhooks salientes firmados con HMAC-SHA256.</li>
+              <li>Envío de email con seis proveedores intercambiables tras una capa propia.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capturas" aria-labelledby="t-capturas">
+      <div class="contenedor">
+        <p class="antetitulo">La interfaz</p>
+        <h2 id="t-capturas">Capturas de la aplicación</h2>
+        <p class="aviso-capturas">Capturas reales de la interfaz, tomadas en local en diciembre de 2026 con el frontend del producto y una API simulada que devolvía <strong>datos ficticios de demostración</strong> (empresas inventadas y el correo demo@example.com). Ningún dato procede de clientes ni del sistema en producción. Los importes se quitaron de la pantalla antes de capturar.</p>
+
+        <div class="capturas">
+          <figure>
+            <div class="marco"><a href="assets/capturas/pipeline-kanban.webp"><img src="assets/capturas/pipeline-kanban.webp" width="1440" height="900" loading="lazy" alt="Tablero Kanban del pipeline con columnas Discovery, Qualification, Proposal y Negotiation. Cada tarjeta muestra el nombre de la oportunidad, la empresa ficticia, la probabilidad y la fecha prevista de cierre. A la izquierda, la barra lateral con Mi día, Dashboard, Leads, Pipeline, Kanban, Pipeline Rules, Ofertas y Calendario."></a></div>
+            <figcaption><strong>Pipeline en Kanban.</strong> Las oportunidades se arrastraban de una etapa a otra.</figcaption>
+          </figure>
+          <figure>
+            <div class="marco"><a href="assets/capturas/leads.webp"><img src="assets/capturas/leads.webp" width="1440" height="900" loading="lazy" alt="Lista de leads con ocho empresas ficticias. Columnas de empresa, contacto, estado (Cualificado, Contactado, Propuesta, Nuevo, Negociación), barra de puntuación, origen y ciudad, con botones de filtros guardados, exportar, importar CSV y nuevo."></a></div>
+            <figcaption><strong>Leads.</strong> Estado, puntuación y origen de cada empresa, con importación CSV y filtros guardados.</figcaption>
+          </figure>
+          <div class="rejilla r2">
+            <figure>
+              <div class="marco"><a href="assets/capturas/mi-dia.webp"><img src="assets/capturas/mi-dia.webp" width="1440" height="900" loading="lazy" alt="Vista Mi día con un saludo, tarjetas de resumen y dos listas: acciones de hoy, con su prioridad, y acciones vencidas, marcadas en rojo."></a></div>
+              <figcaption><strong>Mi día.</strong> Lo que toca hoy y lo que ya va tarde.</figcaption>
+            </figure>
+            <figure>
+              <div class="marco"><a href="assets/capturas/acciones-kanban.webp"><img src="assets/capturas/acciones-kanban.webp" width="1440" height="900" loading="lazy" alt="Tablero de acciones con cuatro columnas: Pendiente, En curso, Completada y Vencida. Cada tarjeta indica la prioridad y la fecha."></a></div>
+              <figcaption><strong>Acciones.</strong> Tablero por estado: pendiente, en curso, completada y vencida.</figcaption>
+            </figure>
+          </div>
+          <figure>
+            <div class="marco"><a href="assets/capturas/automatizaciones.webp"><img src="assets/capturas/automatizaciones.webp" width="1184" height="1100" loading="lazy" alt="Página de automatizaciones con contadores, buscador y filtros por prioridad, implementación y fase. Debajo, las automatizaciones agrupadas por área, como Email Automation y Leads y Captación, cada una con su código, descripción, disparador, prioridad, estado de implementación e interruptor de activación."></a></div>
+            <figcaption><strong>Automatizaciones.</strong> El catálogo agrupado por área, con disparador, prioridad e interruptor para activarlas.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="decisiones" class="seccion-alt" aria-labelledby="t-decisiones">
+      <div class="contenedor">
+        <p class="antetitulo">Decisiones de diseño</p>
+        <h2 id="t-decisiones">Lo que se decidió, y lo que cambió después</h2>
+        <p class="intro">El registro de decisiones de arquitectura (ADR-001, febrero de 2026) fijó las bases cuando era una herramienta interna. Al convertirse en producto, algunas se revisaron.</p>
+
+        <ul class="decisiones">
+          <li>
+            <h3>Monolito modular, no microservicios</h3>
+            <p>Un único backend con routers por dominio, separado en endpoints, servicios y modelos.</p>
+            <p class="porque">Para pocos usuarios, los microservicios solo añadían complejidad; el monolito permitía extraer servicios si hacía falta.</p>
+          </li>
+          <li>
+            <h3>Estados en la base de datos, no en texto libre</h3>
+            <p>Enums nativos de PostgreSQL para cada estado, UUID como clave primaria y JSONB para etiquetas y configuración.</p>
+            <p class="porque">Seguridad de tipos en la propia base de datos y menos tablas auxiliares.</p>
+          </li>
+          <li>
+            <h3>Las automatizaciones pasan por la API</h3>
+            <p>Ningún flujo toca la base de datos directamente: todo entra por la API REST y queda registrado en la propia aplicación.</p>
+            <p class="porque">Las validaciones y la auditoría se aplican igual a una persona que a un flujo automático.</p>
+          </li>
+          <li>
+            <h3>React Query y Zustand, sin Redux</h3>
+            <p>Caché y sincronización con el servidor por un lado; estado local mínimo por otro.</p>
+            <p class="porque">Redux se consideró excesivo para la escala del proyecto.</p>
+          </li>
+          <li class="cambio">
+            <h3>De una sola empresa a muchas organizaciones</h3>
+            <p>El ADR descartaba el modelo multiempresa por ser una aplicación interna. El producto final separa los datos por organización, con su plan, límites y miembros.</p>
+            <p class="porque">Cambio de marzo de 2026, al abrirlo a cualquier startup.</p>
+          </li>
+          <li class="cambio">
+            <h3>Menos dependencia de n8n y de un único proveedor de email</h3>
+            <p>El ADR delegaba los flujos en n8n y el envío en un solo proveedor. Después llegaron un motor interno para los flujos críticos (n8n quedó opcional) y seis proveedores de email intercambiables.</p>
+            <p class="porque">Menos piezas externas de las que depende que funcione lo esencial.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="estado" aria-labelledby="t-estado">
+      <div class="contenedor">
+        <div class="estado">
+          <div class="sello" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6v12M15 6v12"/></svg></div>
+          <div>
+            <p class="antetitulo">Estado</p>
+            <h2 id="t-estado">En pausa desde noviembre de 2026</h2>
+            <p>St4rtup no ofrece servicio, no admite altas y no realiza cobros. El dominio sigue activo solo con un aviso de pausa. Esta página documenta lo que se construyó; no es el producto.</p>
+            <p>El código está publicado en <a href="https://github.com/pedri77/st4rtup">github.com/pedri77/st4rtup</a>. Cada afirmación de esta página tiene su fuente en el archivo <a href="HECHOS.md">HECHOS.md</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>St4rtup · Caso de estudio de un producto en pausa.</p>
+      <p>Construido con IA. Capturas con datos ficticios. <a href="https://github.com/pedri77/st4rtup">Código del producto</a> · <a href="HECHOS.md">Fuentes</a></p>
+    </div>
+  </footer>
+</body>
+</html>
