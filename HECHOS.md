@@ -1,6 +1,6 @@
 # Hechos que afirma la página y su fuente
 
-Rutas relativas al repositorio público del producto ([github.com/pedri77/st4rtup](https://github.com/pedri77/st4rtup)), revisado en solo lectura el 13-12-2026. El historial público empieza el 23-03-2026 (commit `2a06a28`) y el último commit es del 09-09-2026 (`b765009`). Solo se citan ficheros versionados. Lo que no se pudo verificar en el código no aparece en la página.
+Rutas relativas al repositorio del producto, privado desde el 15-12-2026 y revisado en solo lectura el 13-12-2026. El historial empieza el 23-03-2026 (commit `2a06a28`) y el último commit es del 09-09-2026 (`b765009`). Solo se citan ficheros versionados. Lo que no se pudo verificar en el código no aparece en la página.
 
 ## Portada
 

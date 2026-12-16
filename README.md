@@ -4,7 +4,7 @@ Escaparate estático de **St4rtup**, un CRM de ventas y marketing para startups:
 
 El producto está **en pausa desde noviembre de 2026**: sin servicio, sin altas y sin cobros. Esta página no es el producto, solo enseña lo que se construyó.
 
-El código del producto es público: [github.com/pedri77/st4rtup](https://github.com/pedri77/st4rtup).
+El código del producto es privado. La web que tuvo se puede ver en una copia de archivo: [pedri77.github.io/st4rtup-web](https://pedri77.github.io/st4rtup-web/).
 
 ## Qué hay aquí
 
